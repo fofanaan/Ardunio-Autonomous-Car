@@ -4,8 +4,8 @@ Ansu Fofana | Mechanical Engineering Student | Michigan State University
 Project Overview
 I assembled, programmed, and tested an Arduino-based autonomous vehicle. This project
 provided practical experience integrating a vehicle chassis, motors, motor driver, wiring, and
-microcontroller programming into a robotic system.
-My Contributions
+microcontroller programming into a robotic system. 
+  My Contributions
  Assembled the vehicle components, including the wheels and motors.
  Connected and integrated the Arduino controller, motor driver, and wiring.
  Programmed the Arduino to control vehicle movement.
